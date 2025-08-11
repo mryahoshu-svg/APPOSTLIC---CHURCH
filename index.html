@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>APPOSTLIC CHURCH — Receive a Bible Verse</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: url('blue-parchment-texture.jpg') no-repeat center center;
+      background-size: cover;
+      color: #f0f0f0;
+      text-align: center;
+    }
+    .logo {
+      margin-top: 60px;
+    }
+    .logo img {
+      max-width: 160px;
+    }
+    h1 {
+      margin-top: 20px;
+      font-size: 2.3em;
+      letter-spacing: 0.8px;
+    }
+    .subheading {
+      margin-top: 5px;
+      font-size: 1.2em;
+      opacity: 0.85;
+    }
+    .form-container {
+      margin-top: 40px;
+    }
+    label {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 1.2em;
+    }
+    input[type="text"] {
+      width: 80%;
+      max-width: 300px;
+      padding: 10px;
+      font-size: 1em;
+      border-radius: 5px;
+      border: 1px solid #f0f0f0;
+      background-color: #10294e;
+      color: #fff;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 25px;
+      font-size: 1em;
+      border: none;
+      border-radius: 5px;
+      background-color: #f0f0f0;
+      color: #10294e;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">
+    <img src="your-logo.png" alt="APPOSTLIC Church Logo" />
+  </div>
+  <h1>APPOSTLIC CHURCH</h1>
+  <div class="subheading">Receive a Bible Verse</div>
+
+  <div class="form-container">
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+      <br />
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    const verses = [
+      // Hindi verses
+      "प्रभु मेरा चरवाहा है; मुझे कोई घटी न होगी। — भजन संहिता 23:1",
+      "आपका वचन मेरे पांवों के लिये दीपक, और मेरे मार्ग के लिये उजियाला है। — भजन संहिता 119:105",
+      "जो लोग यहोवा की बाट जोहते हैं, वे नया बल प्राप्त करेंगे। — यशायाह 40:31",
+      "प्रेम सब से महान है; यही प्रभु की आज्ञा है। — 1 कुरिन्थियों 13:13",
+      // Marathi verses
+      "प्रभु माझा राखणारा आहे; मला काहीही अभाव होणार नाही. — स्तोत्रसंहिता 23:1",
+      "तुझे वचन माझ्या पायासाठी दीप आहे आणि माझ्या वाटेसाठी प्रकाश आहे. — स्तोत्रसंहिता 119:105",
+      "प्रेम सर्वात मोठे आहे; हीच त्याची आज्ञा आहे. — 1 करिंथकरांस 13:13",
+      "परमेश्वर माझा आश्रय आणि बल आहे. — स्तोत्रसंहिता 46:1"
+      // ⛳️ Add more verses here to complete your 200
+    ];
+
+    document.querySelector("form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const randomVerse = verses[Math.floor(Math.random() * verses.length)];
+      alert("आपका आशीर्वचन:\n\n" + randomVerse);
+    });
+  </script>
+</body>
+</html>
